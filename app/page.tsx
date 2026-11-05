@@ -1,6 +1,7 @@
 'use client';
 import {
   BriefcaseBusiness,
+  CalendarDays,
   ChevronLeft,
   ChevronRight,
   Code2,
@@ -18,6 +19,8 @@ import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, ty
 import BootScreen from "@/components/BootScreen";
 
 const resumeUrl = "/resume.pdf";
+// TODO: swap in your real Calendly link
+const calendlyUrl = "https://calendly.com/hridiukani";
 
 type WindowId = "about" | "projects" | "experience" | "skills" | "resume";
 type WindowState = {
@@ -210,6 +213,17 @@ export default function Portfolio() {
         </div>
 
       </section>
+
+      <a
+        className="schedule-button"
+        href={calendlyUrl}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Schedule a meeting via Calendly"
+      >
+        <CalendarDays className="size-4" />
+        Schedule a call
+      </a>
 
       <nav className="contact-dock" aria-label="Contact Hridi">
         <div className="contact-dock-inner">
