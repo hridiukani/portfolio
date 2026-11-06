@@ -20,7 +20,7 @@ import BootScreen from "@/components/BootScreen";
 
 const resumeUrl = "/resume.pdf";
 // TODO: swap in your real Calendly link
-const calendlyUrl = "https://calendly.com/hridiukani";
+const calendlyUrl = "https://calendly.com/hridiukani/30min";
 
 type WindowId = "about" | "projects" | "experience" | "skills" | "resume";
 type WindowState = {
@@ -37,7 +37,7 @@ const desktopItems: Array<{
   icon: typeof UserRound;
 }> = [
   { id: "about", label: "About me", file: "hello.txt", tone: "sun", icon: UserRound },
-  { id: "projects", label: "Projects", file: "6 items", tone: "rose", icon: Code2 },
+  { id: "projects", label: "Projects", file: "7 items", tone: "rose", icon: Code2 },
   { id: "experience", label: "Experience", file: "timeline.log", tone: "olive", icon: BriefcaseBusiness },
   { id: "skills", label: "Skills", file: "stack.json", tone: "paper", icon: Sparkles },
   { id: "resume", label: "Résumé", file: "hridi.pdf", tone: "sun", icon: FileText },
@@ -66,6 +66,7 @@ const skills = [
 
 const projects: Array<{ name: string; meta: string; accent: "sun" | "olive" | "rose"; description: string; link: string }> = [
   { name: "Akeso", meta: "Python · Docker · LLM agents", accent: "rose", description: "An AI agent that finds and fixes bugs in Python and SQL code on its own, testing each fix inside a safe sandbox before accepting it.", link: "https://github.com/hridiukani/Akeso" },
+  { name: "Cue", meta: "TypeScript · Next.js · WebSockets", accent: "olive", description: "An AI sales-call coach that listens in and streams real-time suggestions to the salesperson in under a second.", link: "https://cue.hridi.space/" },
   { name: "Cincin", meta: "Next.js · FastAPI · PostGIS", accent: "sun", description: "An AI tool that automatically finds and maps happy hour and lunch deals across Phoenix by reading restaurant websites for you.", link: "https://cincin.hridi.space" },
   { name: "SERA", meta: "Hackathon winner · AI/RAG", accent: "rose", description: "An AI chatbot that answers sensitive health questions by voice, which won 1st place at a hackathon and was later turned into a production-ready app.", link: "https://ai-sex-doc-front-end.vercel.app/" },
   { name: "FlowDesk", meta: "Java · Spring Boot · React", accent: "olive", description: "An IT help-desk app that tracks support tickets and automatically assigns them to the right person, built to stay fast under heavy traffic.", link: "https://github.com/hridiukani/SDA-IT-Ticket-Management-System" },
